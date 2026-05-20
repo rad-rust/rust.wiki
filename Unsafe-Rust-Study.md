@@ -1,5 +1,6 @@
-### Summary
+## DLR WebAssembly Interpreter Unsafe Rust Overview
 
+### Summary
 
 In almost all cases, unsafe Rust is used to either enforce careful checking of invariants or to perform more efficient operations once invariants are validated. So, almost all unsafe code can be replaced with a safe alternative, requiring only minor runtime or memory overhead. With some small tweaks, I was able to remove almost all unsafe code from this project.
 
